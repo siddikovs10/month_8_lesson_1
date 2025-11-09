@@ -1,0 +1,27 @@
+# Python bytecode va cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual muhit
+.venv/
+env/
+venv/
+
+# Django fayllari
+*.sqlite3
+db.sqlite3
+*.log
+
+# Media fayllar (foydalanuvchi yuklagan fayllar)
+# media/
+# uploads/
+
+# IDE va OS fayllari
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Requirements backup
+*.bak
